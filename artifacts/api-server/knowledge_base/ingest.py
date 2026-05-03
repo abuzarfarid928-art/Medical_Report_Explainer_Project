@@ -1,6 +1,5 @@
-import uuid
 from pathlib import Path
-from services.vector_store import get_or_create_collection, add_documents, collection_is_empty
+from services.vector_store import get_store
 
 DOCS_PATH = Path(__file__).parent / "medical_docs"
 CHUNK_SIZE = 600
@@ -17,13 +16,16 @@ def chunk_text(text: str, chunk_size: int = CHUNK_SIZE, overlap: int = CHUNK_OVE
         split_at = max(last_period, last_newline)
         if split_at <= start:
             split_at = end
-        chunks.append(text[start:split_at].strip())
+        chunk = text[start:split_at].strip()
+        if chunk:
+            chunks.append(chunk)
         start = split_at - overlap
     return [c for c in chunks if len(c) > 50]
 
 
 def ingest_if_empty():
-    if not collection_is_empty("medical_knowledge"):
+    store = get_store()
+    if store.count() > 0:
         print("Medical knowledge base already populated. Skipping ingestion.")
         return
     print("Populating medical knowledge base...")
@@ -31,20 +33,18 @@ def ingest_if_empty():
 
 
 def ingest_medical_knowledge():
-    collection = get_or_create_collection("medical_knowledge")
-    all_texts = []
-    all_ids = []
-    all_metadatas = []
-    for doc_path in DOCS_PATH.glob("*.txt"):
+    store = get_store()
+    all_texts: list[str] = []
+    all_metadatas: list[dict] = []
+    for doc_path in sorted(DOCS_PATH.glob("*.txt")):
         text = doc_path.read_text(encoding="utf-8")
         chunks = chunk_text(text)
         for chunk in chunks:
             all_texts.append(chunk)
-            all_ids.append(str(uuid.uuid4()))
             all_metadatas.append({"source": doc_path.name})
         print(f"  Loaded {len(chunks)} chunks from {doc_path.name}")
     if all_texts:
-        add_documents(collection, all_texts, all_ids, all_metadatas)
+        store.add_documents(all_texts, all_metadatas)
         print(f"Medical knowledge base ready with {len(all_texts)} chunks.")
     else:
         print("No documents found to ingest.")

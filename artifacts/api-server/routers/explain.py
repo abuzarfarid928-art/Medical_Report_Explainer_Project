@@ -11,7 +11,7 @@ class ExplainRequest(BaseModel):
 
 
 @router.post("/explain")
-async def explain_report(req: ExplainRequest):
+def explain_report(req: ExplainRequest):
     if not req.report_text.strip():
         raise HTTPException(status_code=400, detail="report_text is required.")
     engine = get_engine()

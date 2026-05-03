@@ -17,7 +17,7 @@ class ChatRequest(BaseModel):
 
 
 @router.post("/chat")
-async def chat(req: ChatRequest):
+def chat(req: ChatRequest):
     if not req.report_text.strip():
         raise HTTPException(status_code=400, detail="report_text is required.")
     if not req.question.strip():

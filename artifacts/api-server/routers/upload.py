@@ -19,12 +19,12 @@ def get_report(report_id: str) -> str | None:
 
 
 @router.post("/upload")
-async def upload_report(file: UploadFile = File(...)):
+def upload_report(file: UploadFile = File(...)):
     if not file.filename or not file.filename.lower().endswith(".pdf"):
         raise HTTPException(status_code=400, detail="Only PDF files are supported.")
-    content = await file.read()
+    content = file.file.read()
     if len(content) > MAX_PDF_SIZE_BYTES:
-        raise HTTPException(status_code=400, detail=f"File exceeds {MAX_PDF_SIZE_BYTES // (1024*1024)}MB limit.")
+        raise HTTPException(status_code=400, detail=f"File exceeds {MAX_PDF_SIZE_BYTES // (1024 * 1024)}MB limit.")
     report_id = str(uuid.uuid4())
     pdf_path = UPLOAD_DIR / f"{report_id}.pdf"
     pdf_path.write_bytes(content)
@@ -36,7 +36,10 @@ async def upload_report(file: UploadFile = File(...)):
         except Exception:
             pass
     if not result["success"] or not result["text"].strip():
-        raise HTTPException(status_code=422, detail="Could not extract text from the PDF. Please ensure it is a text-based (not scanned) PDF.")
+        raise HTTPException(
+            status_code=422,
+            detail="Could not extract text from the PDF. Please ensure it is a text-based (not scanned) PDF.",
+        )
     extracted_text = result["text"]
     store_report(report_id, extracted_text)
     biomarkers = parse_biomarkers(extracted_text)

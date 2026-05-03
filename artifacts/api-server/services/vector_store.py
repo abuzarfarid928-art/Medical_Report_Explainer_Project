@@ -1,47 +1,53 @@
-import chromadb
-from chromadb.config import Settings
-from config import CHROMA_DB_PATH
-
-_client = None
+import math
+import re
+from collections import Counter
 
 
-def get_chroma_client() -> chromadb.PersistentClient:
-    global _client
-    if _client is None:
-        _client = chromadb.PersistentClient(
-            path=str(CHROMA_DB_PATH),
-            settings=Settings(anonymized_telemetry=False),
-        )
-    return _client
+class SimpleTextSearch:
+    def __init__(self):
+        self.documents: list[dict] = []
+
+    def _tokenize(self, text: str) -> list[str]:
+        return re.findall(r'\b[a-z]{2,}\b', text.lower())
+
+    def add_documents(self, texts: list[str], metadatas: list[dict] | None = None):
+        if metadatas is None:
+            metadatas = [{} for _ in texts]
+        for text, meta in zip(texts, metadatas):
+            tokens = Counter(self._tokenize(text))
+            self.documents.append({"text": text, "metadata": meta, "tokens": tokens})
+
+    def count(self) -> int:
+        return len(self.documents)
+
+    def _idf(self, word: str) -> float:
+        df = sum(1 for doc in self.documents if word in doc["tokens"])
+        if df == 0:
+            return 0.0
+        return math.log((len(self.documents) + 1) / (df + 1)) + 1.0
+
+    def search(self, query: str, n: int = 6) -> list[str]:
+        if not self.documents:
+            return []
+        query_tokens = self._tokenize(query)
+        if not query_tokens:
+            return [doc["text"] for doc in self.documents[:n]]
+
+        scores: list[float] = []
+        for doc in self.documents:
+            total = sum(doc["tokens"].values()) or 1
+            score = 0.0
+            for token in query_tokens:
+                tf = doc["tokens"].get(token, 0) / total
+                score += tf * self._idf(token)
+            scores.append(score)
+
+        top = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)[:n]
+        return [self.documents[i]["text"] for i in top if scores[i] > 0]
 
 
-def get_or_create_collection(name: str):
-    client = get_chroma_client()
-    return client.get_or_create_collection(
-        name=name,
-        metadata={"hnsw:space": "cosine"},
-    )
+_store = SimpleTextSearch()
 
 
-def add_documents(collection, texts: list[str], ids: list[str], metadatas: list[dict]):
-    collection.add(documents=texts, ids=ids, metadatas=metadatas)
-
-
-def retrieve_relevant_chunks(collection, query: str, n_results: int = 6) -> list[str]:
-    try:
-        results = collection.query(
-            query_texts=[query],
-            n_results=min(n_results, collection.count()),
-            include=["documents"],
-        )
-        return results["documents"][0] if results["documents"] else []
-    except Exception:
-        return []
-
-
-def collection_is_empty(name: str) -> bool:
-    try:
-        col = get_or_create_collection(name)
-        return col.count() == 0
-    except Exception:
-        return True
+def get_store() -> SimpleTextSearch:
+    return _store

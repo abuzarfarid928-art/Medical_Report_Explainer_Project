@@ -1,4 +1,4 @@
-from services.vector_store import get_or_create_collection, retrieve_relevant_chunks
+from services.vector_store import get_store
 from services.report_parser import parse_biomarkers, get_risk_summary
 from services.llm_client import generate_response
 
@@ -24,11 +24,9 @@ DISCLAIMER = "This is an AI-generated explanation for educational purposes only.
 
 
 class MedicalRAGEngine:
-    def __init__(self):
-        self.knowledge_collection = get_or_create_collection("medical_knowledge")
-
     def _retrieve_context(self, query: str) -> tuple[str, int]:
-        chunks = retrieve_relevant_chunks(self.knowledge_collection, query, n_results=6)
+        store = get_store()
+        chunks = store.search(query, n=6)
         context = "\n\n".join(chunks)
         return context, len(chunks)
 
@@ -51,7 +49,7 @@ class MedicalRAGEngine:
 
 Please provide:
 1. A simple explanation of the relevant test results
-2. What each value means (normal/high/low) 
+2. What each value means (normal/high/low)
 3. What might cause any abnormal values (if present)
 4. Simple lifestyle or follow-up recommendations
 5. A reminder to consult their doctor
@@ -99,7 +97,7 @@ Use simple language. Be empathetic and clear. Format with markdown headings.""",
         }
 
 
-_engine = None
+_engine: MedicalRAGEngine | None = None
 
 
 def get_engine() -> MedicalRAGEngine:
