@@ -1,0 +1,97 @@
+COMPLETE BLOOD COUNT (CBC) — COMPREHENSIVE GUIDE
+
+The Complete Blood Count is one of the most common blood tests ordered by doctors. It measures the different components of blood and provides essential information about your overall health.
+
+WHAT IS THE CBC MEASURING?
+
+White Blood Cells (WBC) — Your Immune Army
+White blood cells are your body's defense system against infections and disease. There are five types: neutrophils (fight bacteria), lymphocytes (fight viruses), monocytes (clean up debris), eosinophils (fight parasites and allergic reactions), and basophils (involved in allergic responses).
+
+Normal WBC: 4,500 to 11,000 cells/uL
+
+HIGH WBC (Leukocytosis) — What it might mean:
+- Bacterial infection: Body is fighting bacteria (most common cause)
+- Viral infection: Though viruses usually lower WBC
+- Physical or emotional stress
+- Inflammatory conditions like rheumatoid arthritis
+- Allergic reactions
+- Certain medications (steroids, epinephrine)
+- In rare cases, leukemia (blood cancer) — usually WBC is very high, above 30,000
+
+LOW WBC (Leukopenia) — What it might mean:
+- Viral infections (HIV, influenza, hepatitis)
+- Bone marrow problems
+- Autoimmune diseases (lupus)
+- Chemotherapy or radiation therapy side effects
+- Certain medications (some antibiotics, anticonvulsants)
+- Nutritional deficiencies (B12, folate)
+- Overwhelming bacterial infection (sepsis) can paradoxically lower WBC
+
+HEMOGLOBIN AND ANEMIA
+
+Hemoglobin is the protein inside red blood cells that carries oxygen from your lungs to every part of your body. Low hemoglobin means your body is not getting enough oxygen — this condition is called anemia.
+
+Normal Hemoglobin: Women 12.0-16.0 g/dL, Men 13.5-17.5 g/dL
+
+SYMPTOMS OF ANEMIA:
+- Fatigue and weakness (most common)
+- Shortness of breath with activity
+- Pale or yellowish skin
+- Dizziness or lightheadedness
+- Cold hands and feet
+- Headache
+- Fast heartbeat
+
+TYPES OF ANEMIA — Understanding the Cause:
+
+Iron Deficiency Anemia (most common type):
+- Caused by insufficient iron intake, blood loss (heavy periods, gastrointestinal bleeding), or poor absorption
+- RBCs are small and pale (low MCV)
+- Treatment: Iron supplements, treating the underlying cause
+
+B12 or Folate Deficiency Anemia (megaloblastic):
+- Red blood cells are abnormally large but fewer in number
+- MCV will be high
+- Causes: Poor diet (vegetarian/vegan without supplementation), poor absorption, certain medications
+- Treatment: B12 injections or oral supplements, folate supplements
+
+Anemia of Chronic Disease:
+- Accompanies long-term conditions like kidney disease, cancer, chronic inflammation
+- Body sequesters iron even when stores are adequate
+
+Hemolytic Anemia:
+- Red blood cells are being destroyed faster than they are made
+- Can be hereditary (sickle cell, thalassemia) or acquired
+
+PLATELETS AND CLOTTING
+
+Platelets are tiny blood cells that rush to any site of blood vessel injury and form a plug to stop bleeding. They work with clotting factors (proteins in blood) to seal wounds.
+
+Normal Platelets: 150,000 to 400,000 per microliter
+
+LOW PLATELETS (Thrombocytopenia):
+- Easy bruising even from minor bumps
+- Tiny red or purple dots on skin (petechiae)
+- Prolonged bleeding from cuts
+- Causes: Viral infections (COVID-19, dengue, HIV), medications (heparin, aspirin), immune thrombocytopenia (ITP), liver disease, bone marrow disorders
+- Below 50,000: Significant bleeding risk — doctor will want to investigate urgently
+- Below 20,000: Spontaneous bleeding risk — may need treatment
+
+HIGH PLATELETS (Thrombocytosis):
+- Increased risk of blood clots
+- Can be reactive (infection, inflammation, iron deficiency, after surgery)
+- Primary (essential thrombocythemia): bone marrow making too many platelets
+- Above 1,000,000: High clot risk, needs evaluation
+
+HEMATOCRIT
+Hematocrit is the percentage of your blood that is made up of red blood cells.
+Normal: Women 36-46%, Men 41-53%
+Low hematocrit follows the same patterns as low hemoglobin.
+High hematocrit can indicate dehydration or chronic lung disease.
+
+MEAN CORPUSCULAR VOLUME (MCV)
+MCV measures the average size of your red blood cells.
+Normal: 80-100 fL
+Low MCV (small cells): Iron deficiency anemia, thalassemia
+High MCV (large cells): B12 deficiency, folate deficiency, alcohol use, liver disease, hypothyroidism
+Normal MCV: Anemia of chronic disease, acute blood loss

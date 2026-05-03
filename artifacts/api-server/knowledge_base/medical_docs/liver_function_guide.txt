@@ -1,0 +1,106 @@
+LIVER FUNCTION TESTS — COMPLETE GUIDE
+
+The liver is one of the most important organs in the body. It performs over 500 different functions including filtering toxins from blood, producing proteins, metabolizing medications, producing bile for digestion, and storing energy. Liver function tests (LFTs) help evaluate liver health.
+
+LIVER ENZYMES
+
+ALT — ALANINE AMINOTRANSFERASE
+ALT is found primarily in the liver. When liver cells are damaged, they release ALT into the bloodstream. This makes ALT the most specific marker of liver damage.
+
+Normal ALT: 7 to 56 U/L
+- Mildly elevated (56-200 U/L): Usually indicates mild liver inflammation or fatty liver
+- Moderately elevated (200-1000 U/L): Significant liver disease — hepatitis, alcoholic liver disease, medications
+- Markedly elevated (above 1000 U/L): Severe liver damage — acute hepatitis, toxic injury, ischemic hepatitis
+
+Causes of elevated ALT:
+- Non-alcoholic fatty liver disease (NAFLD) — most common cause, associated with obesity and metabolic syndrome
+- Alcoholic liver disease — alcohol damages liver cells
+- Viral hepatitis (A, B, C) — viral infection causes inflammation
+- Medications: acetaminophen (Tylenol) overdose, statins, antibiotics, herbal supplements
+- Autoimmune hepatitis
+- Celiac disease
+- Thyroid disease
+- Extreme exercise (can mildly elevate ALT)
+
+AST — ASPARTATE AMINOTRANSFERASE
+AST is found in the liver but also in muscles, heart, and kidneys. It is less specific to the liver than ALT.
+
+Normal AST: 10 to 40 U/L
+
+When both ALT and AST are elevated:
+- If ALT > AST: Suggests non-alcoholic liver disease
+- If AST > ALT (especially AST/ALT ratio above 2): Suggests alcoholic liver disease
+- If AST is very high but ALT is only mildly elevated: Muscle damage or heart attack may be the cause
+
+ALKALINE PHOSPHATASE (ALP)
+Normal: 44 to 147 U/L
+
+ALP is present in liver, bone, kidneys, and intestines.
+- Elevated in liver disease (especially bile duct obstruction, cholestasis)
+- Elevated during bone growth (children, pregnancy)
+- High ALP with high GGT: Usually liver problem
+- High ALP with normal GGT: Usually bone problem
+- Very high ALP: May indicate bile duct obstruction, primary biliary cholangitis, or bone metastases
+
+GAMMA-GLUTAMYL TRANSFERASE (GGT)
+Normal: 8 to 61 U/L (varies by sex)
+- Very sensitive marker of alcohol use and liver disease
+- Elevated GGT with elevated ALP strongly suggests liver/bile duct disease
+- GGT can be elevated by even moderate regular alcohol consumption
+
+BILIRUBIN
+Bilirubin is a yellow pigment made when red blood cells break down. The liver processes bilirubin and excretes it into bile.
+
+Total Bilirubin: Normal 0.2 to 1.2 mg/dL
+Direct (Conjugated) Bilirubin: Normal 0 to 0.3 mg/dL
+Indirect (Unconjugated) Bilirubin: Normal 0.2 to 0.9 mg/dL
+
+When bilirubin builds up in blood, it causes jaundice (yellow skin and eyes), dark urine, and pale stools.
+
+Elevated Direct Bilirubin: Liver cannot excrete bilirubin — liver cell damage, bile duct obstruction (gallstones, cancer), cirrhosis
+Elevated Indirect Bilirubin: Red blood cells breaking down too fast (hemolysis), or liver problem with conjugation (Gilbert's syndrome — benign condition)
+
+ALBUMIN
+Albumin is the main protein made by the liver. It keeps fluid in the bloodstream and transports many substances.
+
+Normal Albumin: 3.5 to 5.0 g/dL
+- Low albumin: Indicates reduced liver function (cirrhosis, severe liver disease), malnutrition, kidney disease (protein loss), chronic illness
+- Albumin has a half-life of about 20 days, so it reflects liver function over weeks
+
+PROTHROMBIN TIME (PT) / INR
+The liver makes clotting factors. When liver function is impaired, clotting is impaired.
+Normal PT: 11 to 13.5 seconds
+Normal INR: 0.8 to 1.1 (without blood thinners)
+- Elevated INR in liver disease: Indicates significant liver damage affecting clotting ability
+
+LIVER DISEASE PATTERNS
+
+Fatty Liver Disease (NAFLD/NASH):
+- Mildly elevated ALT and AST (usually 1-3x normal)
+- Associated with obesity, diabetes, high triglycerides
+- Most common liver disease in developed countries (affects 25% of adults)
+- Can progress to cirrhosis if untreated
+
+Alcoholic Liver Disease:
+- ALT elevated but AST disproportionately higher (AST:ALT ratio typically >2)
+- GGT usually markedly elevated
+- Ranges from fatty liver to alcoholic hepatitis to cirrhosis
+
+Viral Hepatitis:
+- Hepatitis A: Acute illness, self-limiting, very high ALT
+- Hepatitis B: Can be acute or chronic, risk of cirrhosis and liver cancer
+- Hepatitis C: Often silent for decades, leading cause of cirrhosis and liver transplantation
+
+Cirrhosis (Advanced Liver Disease):
+- Liver scarring from long-standing damage
+- Manifests as low albumin, elevated bilirubin, prolonged PT/INR
+- Complications: fluid in abdomen (ascites), confusion (hepatic encephalopathy), bleeding (varices)
+
+LIVER PROTECTIVE MEASURES:
+- Limit alcohol consumption (no more than 1 drink/day for women, 2 for men)
+- Maintain healthy weight
+- Get vaccinated for hepatitis A and B
+- Take only recommended doses of medications (especially acetaminophen/Tylenol)
+- Be cautious with herbal supplements — many are hepatotoxic
+- Practice safe sex (hepatitis B, C transmission)
+- Regular monitoring if you have known liver disease

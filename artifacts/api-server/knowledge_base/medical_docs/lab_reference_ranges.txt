@@ -1,0 +1,76 @@
+COMPLETE LABORATORY REFERENCE RANGES
+
+This document provides normal reference ranges for all common blood and urine tests performed in clinical laboratories.
+
+COMPLETE BLOOD COUNT (CBC)
+White Blood Cells (WBC): Normal range 4,500 to 11,000 cells per microliter (K/uL)
+  - Low WBC (below 4,500): May indicate viral infections, bone marrow problems, autoimmune disease, or certain medications
+  - High WBC (above 11,000): May indicate bacterial infection, inflammation, stress response, or in rare cases leukemia
+  - Critical low: below 2,000 (severe immunosuppression)
+  - Critical high: above 30,000 (possible leukemia, severe infection)
+
+Red Blood Cells (RBC): Normal range 4.0 to 5.9 million cells per microliter (M/uL)
+  - Low RBC: Anemia, bleeding, nutritional deficiency, or bone marrow disease
+  - High RBC: Dehydration, high altitude adaptation, polycythemia vera
+
+Hemoglobin (Hgb): Normal range 12.0 to 17.5 g/dL (women 12-16, men 13.5-17.5)
+  - Hemoglobin carries oxygen throughout the body
+  - Low hemoglobin (anemia): Fatigue, shortness of breath, pale skin
+  - High hemoglobin: Dehydration, lung disease, sleep apnea
+
+Hematocrit (Hct): Normal range 36% to 50% (women 36-46%, men 41-53%)
+  - Percentage of blood volume made up by red blood cells
+  - Low hematocrit mirrors low hemoglobin findings
+
+Platelets: Normal range 150,000 to 400,000 per microliter (K/uL)
+  - Platelets help blood clot when you have a cut or injury
+  - Low platelets (thrombocytopenia): Easy bruising, bleeding risk — may indicate viral infection, medications, or bone marrow issues
+  - High platelets (thrombocytosis): Risk of blood clots — may indicate inflammation, iron deficiency, or bone marrow disorder
+  - Critical low: below 50,000 (serious bleeding risk)
+
+Mean Corpuscular Volume (MCV): Normal range 80 to 100 femtoliters (fL)
+  - Measures average size of red blood cells
+  - Low MCV: Iron deficiency anemia, thalassemia
+  - High MCV: B12 or folate deficiency, alcohol use, liver disease
+
+LIPID PANEL
+Total Cholesterol: Desirable below 200 mg/dL; Borderline 200-239; High 240 and above
+LDL Cholesterol ("bad" cholesterol): Optimal below 100 mg/dL; Near optimal 100-129; Borderline high 130-159; High 160-189; Very high 190+
+HDL Cholesterol ("good" cholesterol): Normal above 40 mg/dL for men, above 50 for women; Protective above 60
+Triglycerides: Normal below 150 mg/dL; Borderline 150-199; High 200-499; Very high 500+
+
+METABOLIC PANEL
+Glucose (fasting): Normal 70 to 99 mg/dL; Prediabetes 100-125; Diabetes 126 and above
+HbA1c (glycated hemoglobin): Normal below 5.7%; Prediabetes 5.7-6.4%; Diabetes 6.5% and above
+Creatinine: Normal 0.6 to 1.3 mg/dL (varies by sex and muscle mass)
+Blood Urea Nitrogen (BUN): Normal 7 to 20 mg/dL
+eGFR (estimated Glomerular Filtration Rate): Normal above 60 mL/min/1.73m2; optimal above 90
+Sodium: Normal 136 to 145 mEq/L
+Potassium: Normal 3.5 to 5.0 mEq/L
+Calcium: Normal 8.5 to 10.5 mg/dL
+Bicarbonate: Normal 22 to 29 mEq/L
+Chloride: Normal 98 to 107 mEq/L
+
+LIVER FUNCTION TESTS
+ALT (Alanine Aminotransferase): Normal 7 to 56 U/L — liver inflammation marker
+AST (Aspartate Aminotransferase): Normal 10 to 40 U/L — liver and muscle damage marker
+Alkaline Phosphatase: Normal 44 to 147 U/L — bone, liver, and bile duct marker
+Total Bilirubin: Normal 0.2 to 1.2 mg/dL — waste product from red blood cell breakdown
+Direct Bilirubin: Normal 0 to 0.3 mg/dL
+Albumin: Normal 3.5 to 5.0 g/dL — protein made by liver, reflects nutritional status
+Total Protein: Normal 6.0 to 8.3 g/dL
+
+THYROID FUNCTION
+TSH (Thyroid Stimulating Hormone): Normal 0.4 to 4.0 mIU/L
+Free T4: Normal 0.8 to 1.8 ng/dL
+Free T3: Normal 2.3 to 4.2 pg/mL
+
+URINALYSIS
+pH: Normal 4.5 to 8.0
+Specific Gravity: Normal 1.002 to 1.030
+Protein: Should be negative or trace
+Glucose: Should be negative
+Ketones: Should be negative
+Blood: Should be negative
+Leukocyte Esterase: Should be negative (positive indicates possible UTI)
+Nitrites: Should be negative (positive suggests bacterial infection)

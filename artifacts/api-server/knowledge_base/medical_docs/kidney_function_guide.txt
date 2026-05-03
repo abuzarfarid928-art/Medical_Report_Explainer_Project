@@ -1,0 +1,77 @@
+KIDNEY FUNCTION TESTS — COMPLETE GUIDE
+
+The kidneys are two bean-shaped organs that filter about 200 liters of blood every day, removing waste products and excess fluid as urine. They also regulate blood pressure, balance electrolytes, produce red blood cells (via erythropoietin), and activate vitamin D.
+
+KEY KIDNEY FUNCTION MARKERS
+
+CREATININE
+Creatinine is a waste product from normal muscle activity. Healthy kidneys filter it out efficiently.
+
+Normal Creatinine: Women 0.5–1.1 mg/dL; Men 0.7–1.3 mg/dL
+- Low: Less muscle mass (elderly, malnourished)
+- Mildly high (1.3–2.0): Mild kidney impairment or dehydration
+- High (above 2.0): Significant kidney dysfunction
+- Very high (above 5.0): Severe kidney failure
+
+BLOOD UREA NITROGEN (BUN)
+Waste product from protein breakdown. Kidneys normally clear it.
+
+Normal BUN: 7 to 20 mg/dL
+- High BUN with high creatinine: Kidney disease
+- High BUN with normal creatinine: Dehydration, high protein diet, gastrointestinal bleeding
+- BUN/Creatinine ratio above 20: Dehydration or GI bleeding
+- BUN/Creatinine ratio below 10: Liver disease, low protein intake
+
+eGFR — ESTIMATED GLOMERULAR FILTRATION RATE
+The most important kidney function measure. Calculated from creatinine, age, and sex.
+
+eGFR Staging:
+- Above 90: Normal (Stage 1 if other kidney damage present)
+- 60–89: Mildly decreased (Stage 2)
+- 45–59: Mildly to moderately decreased (Stage 3a)
+- 30–44: Moderately to severely decreased (Stage 3b)
+- 15–29: Severely decreased (Stage 4) — approaching dialysis
+- Below 15: Kidney failure (Stage 5) — dialysis or transplant required
+
+eGFR declines naturally with age (about 1 mL/min/year after age 40).
+
+URINE PROTEIN/ALBUMIN
+Protein leaking into urine is an early warning sign of kidney damage.
+- Urine albumin-to-creatinine ratio (ACR) below 30 mg/g: Normal
+- ACR 30–300 mg/g: Moderately increased — early damage
+- ACR above 300 mg/g: Severely increased — significant damage
+- Dipstick protein: 1+ may warrant further testing
+
+ELECTROLYTES
+
+Sodium (136–145 mEq/L): Low = overhydration/SIADH/heart failure; High = dehydration
+Potassium (3.5–5.0 mEq/L): High (above 6.0) is dangerous and can cause fatal heart rhythm problems; Low causes weakness and arrhythmias
+Phosphorus (2.5–4.5 mg/dL): Accumulates in kidney disease, contributes to bone disease
+Calcium (8.5–10.5 mg/dL): Kidney disease can cause low calcium due to reduced vitamin D activation
+
+CAUSES OF KIDNEY DISEASE
+
+Diabetes mellitus: #1 cause worldwide. High blood sugar damages kidney blood vessels.
+Hypertension: #2 cause. High pressure damages glomeruli.
+Glomerulonephritis: Immune-mediated inflammation of kidney filters.
+Polycystic kidney disease: Genetic, large cysts replace normal tissue.
+Medications: NSAIDs (ibuprofen, naproxen), contrast dye, some antibiotics can cause acute kidney injury.
+Recurrent UTIs/kidney infections: If untreated can cause scarring.
+Kidney stones: Obstruction damages kidney tissue.
+
+ACUTE KIDNEY INJURY (AKI)
+Sudden creatinine rise over hours to days.
+- Pre-renal: Dehydration, blood loss, heart failure — kidneys underperfused
+- Intrinsic renal: Drugs, infections, contrast dye damage kidney cells
+- Post-renal: Obstruction (stones, prostate, tumor) blocks urine flow
+Treatment: Remove the cause; fluids; may temporarily need dialysis.
+
+PROTECTING YOUR KIDNEYS
+- Control blood pressure (target below 130/80)
+- Control blood sugar tightly if diabetic
+- Stay well hydrated
+- Avoid NSAIDs (use acetaminophen/Tylenol instead)
+- Tell doctors about kidney disease before CT scans with contrast or new medications
+- Low-sodium diet (reduces pressure on kidneys)
+- Quit smoking
+- Annual kidney function checks if diabetic or hypertensive

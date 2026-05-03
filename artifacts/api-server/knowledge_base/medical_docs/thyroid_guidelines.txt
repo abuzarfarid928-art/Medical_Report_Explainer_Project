@@ -1,0 +1,128 @@
+THYROID FUNCTION TESTS — COMPLETE GUIDE
+
+The thyroid gland is a small, butterfly-shaped gland at the base of your neck. It produces thyroid hormones that regulate virtually every metabolic process in your body — energy production, heart rate, body temperature, growth, and metabolism. Thyroid disorders are among the most common hormonal conditions, affecting about 1 in 8 women over a lifetime.
+
+THE THYROID HORMONE AXIS
+The hypothalamus in the brain signals the pituitary gland to release Thyroid Stimulating Hormone (TSH). TSH tells the thyroid gland to produce T4 (thyroxine) and T3 (triiodothyronine). T4 is the inactive form; most is converted to the active T3 in body tissues.
+
+KEY THYROID TESTS
+
+TSH — THYROID STIMULATING HORMONE
+TSH is the most important and sensitive test for thyroid function. It works in the opposite direction from what you might expect: when thyroid hormone is LOW, the pituitary releases MORE TSH to stimulate the thyroid. When thyroid hormone is HIGH, TSH goes DOWN.
+
+Normal TSH: 0.4 to 4.0 mIU/L (some labs use 0.5-5.0)
+
+TSH Interpretation:
+- High TSH (above 4.0): Hypothyroidism — thyroid not producing enough hormone
+- Low TSH (below 0.4): Hyperthyroidism — thyroid producing too much hormone
+- Very low TSH (below 0.1): Significant hyperthyroidism or excess thyroid medication
+- Very high TSH (above 10): Overt hypothyroidism — usually needs treatment
+
+Subclinical hypothyroidism: TSH slightly high (4-10) with normal T4 — may or may not need treatment depending on symptoms and age.
+
+HYPOTHYROIDISM — UNDERACTIVE THYROID
+The thyroid produces too little hormone, slowing down body processes.
+
+Causes:
+- Hashimoto's thyroiditis (most common): Autoimmune — immune system attacks thyroid
+- After radioactive iodine or thyroid surgery
+- Iodine deficiency (rare in developed countries)
+- Medications (amiodarone, lithium)
+- After pregnancy (postpartum thyroiditis)
+
+Symptoms (think SLOW):
+- Fatigue and sluggishness (very common)
+- Weight gain despite no change in eating
+- Cold intolerance (always feeling cold)
+- Constipation
+- Dry skin and hair, hair loss
+- Puffy face and eyes
+- Hoarse voice
+- Slow heart rate (bradycardia)
+- Depression and memory problems ("brain fog")
+- Heavy menstrual periods
+- Muscle weakness and aches
+- High cholesterol (thyroid hormones control cholesterol metabolism)
+
+Lab findings in hypothyroidism:
+- TSH: HIGH
+- Free T4: LOW
+- Free T3: LOW
+- Cholesterol: Often elevated
+- Anemia: May be present
+- Anti-TPO antibodies: Elevated in Hashimoto's (autoimmune)
+- CK (muscle enzyme): May be elevated
+
+Treatment:
+- Levothyroxine (synthetic T4): Daily oral tablet, taken on empty stomach
+- Goal: TSH in normal range (0.4-4.0)
+- Symptoms improve gradually over weeks to months
+- Most people take thyroid medication for life
+
+HYPERTHYROIDISM — OVERACTIVE THYROID
+The thyroid produces too much hormone, speeding up body processes.
+
+Causes:
+- Graves' disease (most common): Autoimmune — antibodies stimulate thyroid to overproduce
+- Toxic nodular goiter: One or more nodules produce excess hormone
+- Thyroiditis: Inflammation releases stored hormones (usually temporary)
+- Excess thyroid medication
+
+Symptoms (think FAST):
+- Rapid or irregular heartbeat (palpitations)
+- Weight loss despite increased appetite
+- Heat intolerance and sweating
+- Tremors (shaking hands)
+- Anxiety, irritability, nervousness
+- Frequent bowel movements or diarrhea
+- Fatigue and muscle weakness
+- Difficulty sleeping (insomnia)
+- Light or infrequent menstrual periods
+- Protruding eyes (exophthalmos) — specific to Graves' disease
+- Enlarged thyroid (goiter)
+
+Lab findings in hyperthyroidism:
+- TSH: LOW or undetectable
+- Free T4: HIGH
+- Free T3: HIGH (T3 toxicosis: T3 high but T4 normal)
+- TSI (thyroid stimulating immunoglobulin): Positive in Graves' disease
+
+Treatment options:
+- Anti-thyroid medications (methimazole, propylthiouracil)
+- Radioactive iodine treatment (destroys thyroid tissue)
+- Surgery (thyroidectomy)
+- Beta-blockers for symptom control (heart rate, tremor)
+
+T4 AND T3 HORMONES
+
+Free T4 (Thyroxine): Normal 0.8 to 1.8 ng/dL
+- T4 is the main hormone produced by the thyroid gland
+- "Free" means not bound to protein (biologically active form)
+- Most T4 is converted to T3 in peripheral tissues
+
+Free T3 (Triiodothyronine): Normal 2.3 to 4.2 pg/mL
+- T3 is the active form of thyroid hormone
+- Much more potent than T4
+- Measured when T3 toxicosis suspected or for monitoring
+- Some conversion problems may cause low T3 with normal T4
+
+THYROID ANTIBODIES
+Anti-TPO (Anti-Thyroid Peroxidase) Antibodies:
+- Present in 90-95% of Hashimoto's thyroiditis
+- Also present in ~75% of Graves' disease
+- Can be present without thyroid dysfunction (10% of healthy people)
+
+Anti-Thyroglobulin Antibodies:
+- Less specific, also present in autoimmune thyroid disease
+
+TSI (Thyroid Stimulating Immunoglobulin):
+- Specific to Graves' disease
+- Antibodies that mimic TSH and constantly stimulate thyroid
+
+THYROID NODULES
+Thyroid nodules are very common (found in up to 50% of adults on ultrasound). Most are benign (non-cancerous) colloid nodules or cysts. About 5-10% of nodules are malignant. Suspicious features on ultrasound prompt biopsy (fine needle aspiration). TSH, T4, T3 levels do not diagnose thyroid cancer.
+
+MONITORING THYROID DISEASE
+- TSH should be checked 6-8 weeks after starting or changing thyroid medication
+- Once stable, annual TSH monitoring is appropriate
+- Pregnancy: Thyroid function changes — closer monitoring needed
