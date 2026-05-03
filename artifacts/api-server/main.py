@@ -1,16 +1,5 @@
-import asyncio
-import threading
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
-
-def run_ingestion():
-    try:
-        from knowledge_base.ingest import ingest_if_empty
-        ingest_if_empty()
-    except Exception as e:
-        print(f"Ingestion error (non-fatal): {e}")
-
 
 app = FastAPI(title="Medical Report Explainer API", version="1.0.0")
 
@@ -24,9 +13,12 @@ app.add_middleware(
 
 
 @app.on_event("startup")
-async def startup_event():
-    thread = threading.Thread(target=run_ingestion, daemon=True)
-    thread.start()
+def startup_event():
+    try:
+        from knowledge_base.ingest import ingest_if_empty
+        ingest_if_empty()
+    except Exception as e:
+        print(f"Ingestion error (non-fatal): {e}")
 
 
 from routers import upload, explain, chat
@@ -37,5 +29,5 @@ app.include_router(chat.router, prefix="/api")
 
 
 @app.get("/api/healthz")
-async def health():
+def health():
     return {"status": "ok"}

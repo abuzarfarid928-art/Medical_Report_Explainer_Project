@@ -2,25 +2,21 @@ from pathlib import Path
 from services.vector_store import get_store
 
 DOCS_PATH = Path(__file__).parent / "medical_docs"
-CHUNK_SIZE = 600
-CHUNK_OVERLAP = 80
+CHUNK_SIZE = 500
 
 
-def chunk_text(text: str, chunk_size: int = CHUNK_SIZE, overlap: int = CHUNK_OVERLAP) -> list[str]:
+def chunk_text(text: str, chunk_size: int = CHUNK_SIZE) -> list[str]:
+    """Split text into fixed-size chunks, always advancing forward."""
     chunks = []
     start = 0
-    while start < len(text):
-        end = min(start + chunk_size, len(text))
-        last_period = text.rfind(".", start, end)
-        last_newline = text.rfind("\n", start, end)
-        split_at = max(last_period, last_newline)
-        if split_at <= start:
-            split_at = end
-        chunk = text[start:split_at].strip()
-        if chunk:
+    text_len = len(text)
+    while start < text_len:
+        end = min(start + chunk_size, text_len)
+        chunk = text[start:end].strip()
+        if len(chunk) > 40:
             chunks.append(chunk)
-        start = split_at - overlap
-    return [c for c in chunks if len(c) > 50]
+        start = end  # Always advance by chunk_size — no overlap, no backward movement
+    return chunks
 
 
 def ingest_if_empty():
