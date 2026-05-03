@@ -1,7 +1,7 @@
 import { useState, useCallback, useEffect, useRef } from "react";
 import { useDropzone } from "react-dropzone";
 import { motion, AnimatePresence } from "framer-motion";
-import { UploadCloud, File, AlertCircle, Activity, ChevronRight, MessageSquare, Send, ShieldAlert, CheckCircle2, X } from "lucide-react";
+import { UploadCloud, File, FileText, AlertCircle, Activity, ChevronRight, MessageSquare, Send, ShieldAlert, CheckCircle2, X, HeartPulse } from "lucide-react";
 import { toast } from "sonner";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
